@@ -87,7 +87,7 @@ closed（合拢） ⇄ scatter（散开） ⇄ focus（照片放大）
 由于使用了 ES Modules 与 `fetch`，请通过 HTTP 服务访问，不要直接双击 `index.html`。
 
 ```bash
-cd Wish-Upon-a-Christmas-Star-
+cd Wish-Upon-a-Christmas-Star
 python -m http.server 8080
 # 或者：npx serve .
 ```
