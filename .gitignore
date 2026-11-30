@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# dependencies & tooling
+node_modules/
+_tools/
+_tmp/
+*.log
+.env
+.env.*
+
+# local test / build artifacts
+_check.mjs
+_dom.html
+_server.*
+_screenshot*.png
+_shot*.png
+_state_*.png
+_public*.png
+_mobile.png
+_final_public.png
+_wish*.png
+*.tar.gz
+
+# keep docs assets
+!docs/*.jpg
